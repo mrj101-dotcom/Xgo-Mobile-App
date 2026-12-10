@@ -1,0 +1,31 @@
+{
+  "api": {
+    "google_calendar_api_base_url": "https://www.googleapis.com/calendar/v3",
+    "google_calendar_oauth_token": "",
+    "spotify_api_base_url": "https://api.spotify.com/v1",
+    "spotify_client_id": "",
+    "spotify_oauth_token": "",
+    "twitch_client_id": "",
+    "twitch_helix_base_url": "https://api.twitch.tv/helix",
+    "twitch_oauth_token": "",
+    "youtube_api_key": "",
+    "youtube_data_api_base_url": "https://www.googleapis.com/youtube/v3"
+  },
+  "app_name": "Garland Mobile",
+  "chatbot_reply": "instant",
+  "home_products": [
+    "stream-chatbot",
+    "garland-music",
+    "garland-video",
+    "easy-assistant",
+    "blind-gamer",
+    "smart-glasses",
+    "dementia-tracker",
+    "garland-app"
+  ],
+  "max_width_px": 480,
+  "music_demo_tone_hz": 440,
+  "notes": "Example settings only. Change the app name or the home product list here if you like. No real API keys, accounts, or personal data in this file.",
+  "theme": "navy-teal-gold",
+  "version": "1.3.0"
+}
