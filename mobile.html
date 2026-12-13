@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Garland Mobile App — Phone App Starter v1.3.0 -->
+<!-- Xgo Mobile App — Phone App Starter v1.3.2 -->
 <!-- Single-file web app. Works offline. No account, no external requests. -->
 <!-- Not a native iOS / Android app. See README.md for the honest limits. -->
 <html lang="en">
@@ -7,7 +7,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#14365d">
-<title>Garland Mobile — Phone App Starter</title>
+<title>Xgo Mobile — Phone App Starter</title>
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
@@ -58,8 +58,8 @@
 <body>
 <div class="phone">
   <header>
-    <h1>Garland <span class="gold">Mobile</span></h1>
-    <p>All your Garland products, in your pocket. Aussie made.</p><p><span class="version-badge" style="display:inline-block;background:#f5b301;color:#14365d;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;">v1.3.0</span> <span style="font-size:15px;color:#9ca3af;">Offline mode &middot; Data stays on this device</span></p>
+    <h1>Xgo <span class="gold">Mobile</span></h1>
+    <p>All your Xgo products, in your pocket. Aussie made.</p><p><span class="version-badge" style="display:inline-block;background:#f5b301;color:#14365d;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;">v1.3.2</span> <span style="font-size:15px;color:#9ca3af;">Offline mode &middot; Data stays on this device</span></p>
   </header>
   <div class="local">Local mode &middot; works offline</div>
 
@@ -71,7 +71,7 @@
       <div class="grid" id="grid"></div>
       <button class="big-btn" id="help-btn">Need help setting up?</button>
       <button class="big-btn secondary" id="resources-btn">Help resources — 000, Lifeline, Beyond Blue</button>
-      <div class="why-card" style="background:linear-gradient(135deg,#14365d,#0f766e);border-radius:14px;padding:16px;margin:12px 0;"><h3 style="color:#FFCD00;margin-top:0;">Why Garland?</h3><p style="font-size:17px;">Works offline. One-off price — no subscription, no account. Simple, instant, made to help people.</p><p style="font-size:15px;color:#cfe3e3;">Honest note: this app does not beat big platforms on catalogue, scale, live network, or raw capability. It wins on being simple, cheap, offline, and easy to use.</p></div>
+      <div class="why-card" style="background:linear-gradient(135deg,#14365d,#0f766e);border-radius:14px;padding:16px;margin:12px 0;"><h3 style="color:#FFCD00;margin-top:0;">Why Xgo?</h3><p style="font-size:17px;">Works offline. One-off price — no subscription, no account. Simple, instant, made to help people.</p><p style="font-size:15px;color:#cfe3e3;">Honest note: this app does not beat big platforms on catalogue, scale, live network, or raw capability. It wins on being simple, cheap, offline, and easy to use.</p></div>
       <p id="no-results" style="display:none;">No products match that search. Try &quot;chatbot&quot;, &quot;music&quot; or &quot;easy&quot;.</p>
     </section>
 
@@ -81,7 +81,7 @@
       <h2>Chatbots</h2>
       <p>Talk to the chatbot. It replies instantly, with empathy.</p>
       <div class="chatbox" id="chatbox" aria-live="polite">
-        <p class="bot"><strong>Garland Bot:</strong> Hi there! How are you going today?</p>
+        <p class="bot"><strong>Xgo Bot:</strong> Hi there! How are you going today?</p>
       </div>
       <div class="row">
         <input id="chat-input" type="text" placeholder="Type a message&hellip;" aria-label="Type a message">
@@ -98,14 +98,14 @@
     <section class="screen" id="screen-music">
       <button class="big-btn secondary" onclick="showScreen('home')">&larr; Back to Home</button>
       <h2>Music</h2>
-      <p>Garland Music — 11 playlists, 55 tracks. Tap play to hear a sample tone.</p>
+      <p>Xgo Music — 11 playlists, 55 tracks. Tap play to hear a sample tone.</p>
       <div class="detail">
         <h3 id="now-playing">Now playing: Southern Cross Sky</h3>
         <p id="track-info">Made in Australia &middot; Aussie rock &middot; sample tone</p>
         <button class="big-btn" id="play-btn">&#9654; Play sample tone</button>
         <button class="big-btn secondary" id="next-btn">Next track</button>
       </div>
-      <p>Full player: Garland Music, US$49. This is a small sample of it.</p>
+      <p>Full player: Xgo Music, US$49. This is a small sample of it.</p>
     </section>
 
     <!-- HELP -->
@@ -172,19 +172,19 @@
     <button data-screen="settings"><span class="nicon">&#9881;</span>Settings</button>
     <button data-screen="help"><span class="nicon">?</span>Help</button>
   </nav>
-  <footer>Garland Mobile v1.3.0 &middot; Offline &middot; Data stays on this device</footer>
+  <footer>Xgo Mobile v1.3.2 &middot; Offline &middot; Data stays on this device</footer>
 </div>
 
 <script>
 var PRODUCTS = [
   { id: "stream-chatbot", icon: "\uD83D\uDCAC", name: "Stream Chatbot", desc: "Commands, auto-replies and empathy for Twitch, YouTube and Kick.", price: "US$49", features: ["20 commands", "Replies to normal chat", "Empathetic replies", "Instant, no delay", "Twitch setup included"] },
-  { id: "garland-music", icon: "\uD83C\uDFB5", name: "Garland Music", desc: "Music player, navy, teal and gold. 11 playlists, 55 tracks.", price: "US$49", features: ["11 playlists, 55 tracks", "Search, shuffle, repeat", "Made in Australia playlist", "Works offline"] },
-  { id: "garland-video", icon: "\uD83C\uDFA5", name: "Garland Video", desc: "YouTube-style starter with search, playlists and Watch Later.", price: "US$49", features: ["20 videos, 5 channels", "Search and Trending", "Watch Later", "Streaming starter"] },
+  { id: "garland-music", icon: "\uD83C\uDFB5", name: "Xgo Music", desc: "Music player, navy, teal and gold. 11 playlists, 55 tracks.", price: "US$49", features: ["11 playlists, 55 tracks", "Search, shuffle, repeat", "Made in Australia playlist", "Works offline"] },
+  { id: "garland-video", icon: "\uD83C\uDFA5", name: "Xgo Video", desc: "YouTube-style starter with search, playlists and Watch Later.", price: "US$49", features: ["20 videos, 5 channels", "Search and Trending", "Watch Later", "Streaming starter"] },
   { id: "easy-assistant", icon: "\uD83D\uDE0A", name: "Easy Assistant", desc: "Simple, kind assistant for people with learning difficulties.", price: "US$49", features: ["Large text, simple words", "Picture buttons — no reading needed", "Voice read-aloud", "Tap to Talk mode"] },
   { id: "blind-gamer", icon: "\uD83C\uDFAE", name: "Blind Gamer", desc: "Voice descriptions and a sound game, for blind players.", price: "US$49", features: ["Voice read-aloud", "Spoken game scenes", "Sound guessing game", "No visuals needed"] },
   { id: "smart-glasses", icon: "\uD83D\uDC53", name: "Smart Glasses", desc: "Heads-up display with Blind Mode, Walk Scan and emergency help.", price: "US$49", features: ["Blind Mode", "Walk Scan", "Emergency voice command", "PIN unlock"] },
   { id: "dementia-tracker", icon: "\uD83D\uDCCD", name: "Dementia Tracker", desc: "Safe-zone tracker for families, open source, with an API.", price: "US$49", features: ["Safe zone and alerts", "Open source API", "Family use only, with consent", "Simulated location only"] },
-  { id: "garland-app", icon: "\uD83D\uDCE6", name: "Garland App", desc: "Easy setup program with bot control for Twitch and social media.", price: "US$49", features: ["Setup wizard", "Bot control panel", "All 22 products in one place", "Works offline"] }
+  { id: "garland-app", icon: "\uD83D\uDCE6", name: "Xgo App", desc: "Easy setup program with bot control for Twitch and social media.", price: "US$49", features: ["Setup wizard", "Bot control panel", "All 22 products in one place", "Works offline"] }
 ];
 
 var TRACKS = [
@@ -253,7 +253,7 @@ function addChat(who, text) {
   var box = document.getElementById("chatbox");
   var p = document.createElement("p");
   p.className = who === "me" ? "me" : "bot";
-  p.textContent = (who === "me" ? "You: " : "Garland Bot: ") + text;
+  p.textContent = (who === "me" ? "You: " : "Xgo Bot: ") + text;
   box.appendChild(p);
   box.scrollTop = box.scrollHeight;
 }
@@ -339,7 +339,7 @@ document.getElementById("reset-btn").addEventListener("click", function () {
   box.innerHTML = "";
   var p = document.createElement("p");
   p.className = "bot";
-  p.textContent = "Garland Bot: Hi there! How are you going today?";
+  p.textContent = "Xgo Bot: Hi there! How are you going today?";
   box.appendChild(p);
   document.getElementById("chat-input").value = "";
   trackIndex = 0;

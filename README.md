@@ -1,8 +1,8 @@
-# Garland Mobile App — Phone App Starter
+# Xgo Mobile App — Phone App Starter
 
 **Price: US$49 — one-off, no subscription.**
 
-A phone-friendly app for all the Garland products, in one place.
+A phone-friendly app for all the Xgo products, in one place.
 Open it on your phone, tap a product, and try it — big touch buttons,
 bottom navigation, and a search box. Works offline, no account needed.
 
@@ -18,7 +18,7 @@ bottom navigation, and a search box. Works offline, no account needed.
 
 - **Settings page added:** text size, reset (clears the chat and the search), offline mode, and privacy — now on the bottom navigation bar.
 - **Bug fix:** Play now resumes a suspended audio context, so the sample tone sounds on the first tap after the page loads.
-- **Fixed:** the Garland App card said “All 24 products” — it is 22 products. The Video card no longer claims a live stream.
+- **Fixed:** the Xgo App card said “All 24 products” — it is 22 products. The Video card no longer claims a live stream.
 - **Polished theme:** navy / teal / gold header, v1.3.0 version badge, offline-mode line.
 
 - **Google Play readiness:** every app now has a Settings page (text size, reset, offline mode, privacy), a Help page, and an offline-mode indicator. Every button, page, and config was re-tested — see "Checks run (v1.3.0)" below.
@@ -28,12 +28,12 @@ bottom navigation, and a search box. Works offline, no account needed.
 ## What it does
 
 - **Home screen** with big buttons for the main products: Stream
-  Chatbot, Garland Music, Garland Video, Easy Assistant, Blind Gamer,
-  Smart Glasses, Dementia Tracker, and Garland App.
+  Chatbot, Xgo Music, Xgo Video, Easy Assistant, Blind Gamer,
+  Smart Glasses, Dementia Tracker, and Xgo App.
 - **Search** — type "chatbot", "music" or "easy" and it filters the list.
 - **Chatbots tab** — talk to the demo chatbot. It replies instantly,
   with empathy: try "hi", "!song", "I feel sad", or "thanks".
-- **Music tab** — a small demo of Garland Music, with a demo tone and
+- **Music tab** — a small demo of Xgo Music, with a demo tone and
   a next-track button. 6 tracks listed here; the full player has
   11 playlists and 55 tracks.
 - **Help tab** — how to use the app, what it is not, and help
@@ -71,7 +71,7 @@ app, on the Help tab and from the Home screen button
 - **Smaller, neater font:** 18px body text, 26px headings, with big tappable buttons kept.
 - **Separate pages, like a real app:** Home, main pages, and Help are separate screens — only one shows at a time. A bottom navigation bar moves between them, and every page has a "Back to Home" button.
 - **More user friendly:** clear labels, helpful hints on every page, confirmation messages when you tap a button, and a Help page in every app.
-- **More professional:** polished header with the Garland brand and a v1.2.0 version badge, card layouts with rounded corners and shadows, colour gradients, and one consistent theme across all Garland apps.
+- **More professional:** polished header with the Xgo brand and a v1.2.0 version badge, card layouts with rounded corners and shadows, colour gradients, and one consistent theme across all Xgo apps.
 - **Fast:** no external requests, no delays, instant replies.
 
 ## Separate pages — how to use them
@@ -98,7 +98,7 @@ It does **not** beat big platforms on catalogue, scale, live network, or raw cap
   here is local demo logic. A real connection needs the buyer's own
   account and API key — see the Stream Chatbot kit for that.
 - **No real music, no real videos.** The music tab plays a demo tone
-  only. The full Garland Music and Garland Video kits are separate
+  only. The full Xgo Music and Xgo Video kits are separate
   products.
 - **Not a medical service.** If you are in danger, call 000
   (Australia). The app does not call anyone.
@@ -119,13 +119,31 @@ It does **not** beat big platforms on catalogue, scale, live network, or raw cap
 - Config validated as JSON, version 1.3.0, no real keys — passed.
 - Re-zipped and verified with `unzip -t` — passed.
 
+## What's new in v1.3.2 (Dec 2026)
+
+- Gemini upgraded to Gemini 3: default model `gemini-3.8-flash` (1,048,576 token context, 64,000 token output, multimodal text/image/audio/video), pro option `gemini-3-pro`. No Gemini 5 exists as of Dec 2026. Prices and honest limits unchanged.
+
+## What's new in v1.3.1 (Dec 2026)
+
+- **Gemini-ready:** optional Google Gemini support (see below). The app still works fully offline as a demo with no key.
+
+## Gemini (optional — buyer's own key)
+
+With a key, Gemini can power the in-app chatbot and explain any Xgo product in plain language, right on the phone.
+
+Gemini is Google's multimodal AI — Gemini 3.8 Flash by default (text/image/audio/video in, 1,048,576 token context, 64,000 token output), with Gemini 3 Pro as the pro option. To use it, the buyer gets their own free key from Google AI Studio (https://aistudio.google.com) and puts it in `GEMINI_API_KEY` or the `gemini` block in `config.example.json` — no key is included, and the placeholder is empty on purpose. Full details: API.md.
+
+No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro. Updated Dec 2026.
+
+**Honest limits:** Xgo does not beat Gemini on raw capability, model size, or scale. What this product offers instead: a simple offline demo, a one-off price with no subscription, and an app made to help people. Gemini is a separate Google service with its own terms, pricing and limits.
+
 ## Future-proofing
 
 - Single file, no external requests, no packages to install.
 - No API keys in the code. If a platform changes its API, only the
   separate chatbot kits need updating — this app keeps working as a
   phone-friendly front end.
-- Version: v1.3.0.
+- Version: v1.3.2.
 
 ## Price
 
@@ -133,6 +151,6 @@ US$49 one-off. No subscription. The buyer keeps the file.
 
 ## Version notes
 
-- **v1.2.0** — Smaller font (18px body, 26px headings), separate pages with bottom navigation, Back buttons and a Help page, polished header with version badge, Why Garland card, and every button re-tested.
+- **v1.2.0** — Smaller font (18px body, 26px headings), separate pages with bottom navigation, Back buttons and a Help page, polished header with version badge, Why Xgo card, and every button re-tested.
 
 **API-ready — works offline as a demo now, connect your own API key to go live.** See `API.md` for the correct API, endpoint, and what you need to supply. No keys are included.

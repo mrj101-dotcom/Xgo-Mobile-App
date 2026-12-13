@@ -1,4 +1,4 @@
-# Phone Setup — Garland Mobile App
+# Phone Setup — Xgo Mobile App
 
 How to open the app on your phone and add it to your home screen.
 Simple steps, no account needed.
@@ -32,7 +32,7 @@ Simple steps, no account needed.
 1. Open `mobile.html` in Safari.
 2. Tap the **Share** button (the square with an arrow).
 3. Tap **Add to Home Screen**.
-4. Tap **Add**. The Garland Mobile icon is now on your home screen.
+4. Tap **Add**. The Xgo Mobile icon is now on your home screen.
 5. Tap the icon any time to open the app.
 
 ### Android (Chrome)

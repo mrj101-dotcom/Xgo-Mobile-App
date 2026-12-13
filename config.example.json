@@ -11,8 +11,14 @@
     "youtube_api_key": "",
     "youtube_data_api_base_url": "https://www.googleapis.com/youtube/v3"
   },
-  "app_name": "Garland Mobile",
+  "app_name": "Xgo Mobile",
   "chatbot_reply": "instant",
+  "gemini": {
+    "api_key": "",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "model": "gemini-3.8-flash",
+    "pro_model": "gemini-3-pro"
+  },
   "home_products": [
     "stream-chatbot",
     "garland-music",
@@ -27,5 +33,5 @@
   "music_demo_tone_hz": 440,
   "notes": "Example settings only. Change the app name or the home product list here if you like. No real API keys, accounts, or personal data in this file.",
   "theme": "navy-teal-gold",
-  "version": "1.3.0"
+  "version": "1.3.2"
 }
